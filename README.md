@@ -5,12 +5,10 @@ Permite realizar **login**, **depósitos**, **saques**, **extrato** e **controle
 
 ---
 
-## 👨‍💻 Autores                           
+## 👨‍💻 Autor                          
 | Nome     | Perfil      | GitHub      |
 |----------|---------------|-------------|
 | Rodrigo  | [LinkedIn](www.linkedin.com/in/márcio-rodrigo-do-nascimento-364a65384)  | [Meu Baú](https://github.com/Rd-feriaza/)  |
-| Erick    | [LinkedIn]()  | [Depósito]()  |
-| Viviane  | [LinkedIn]()  | [Armário]()  |
 
 
 ---
